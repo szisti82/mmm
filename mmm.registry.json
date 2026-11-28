@@ -4,6 +4,14 @@
   "description": "Magyar MyBible Modulok gyűjteménye",
   "modules": [
     {
+      "download_url": "https://szisti82.github.io/mmm/ARNY.zip",
+      "file_name": "ARNY.zip",
+      "language_code": "hu",
+      "description": "Aranyas Biblia 1685",
+      "update_date": "2026-11-28",
+      "update_info": "Szent BIBLIA. Nyomtattatott Amszterdamban Misztótfalusi Kis Miklós által 1685-ben."    
+    },
+    {
       "download_url": "https://szisti82.github.io/mmm/Cham-d.devotions.zip",
       "file_name": "Cham-d.devotions.zip",
       "language_code": "hu",
